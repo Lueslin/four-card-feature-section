@@ -25,7 +25,7 @@ Users should be able to:
 
 ### Screenshot
 
-!(./images/screenshot.png)
+![Product preview card component screenshot](./images/screenshot.png)
 
 ### Links
 
